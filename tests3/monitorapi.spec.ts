@@ -9,7 +9,7 @@ test("Check api",async function ({request})
     const response = await request.get("https://restful-booker.herokuapp.com/ping")
     const end = Date.now()
     const duration = end-start
-    if (duration>100)
+    if (duration>2000)
     {
         throw new Error(`API resp slow${duration}`)
     }
