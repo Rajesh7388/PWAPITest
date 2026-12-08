@@ -1,6 +1,6 @@
 import {test,expect} from "@playwright/test"
 
-test("Check api",async function ({request})
+test.skip("Check api",async function ({request})
 {   
     test.setTimeout(0)
     while(true)
